@@ -1,0 +1,16 @@
+fl=721f25
+h=pyypl.com.de
+ip=2a01:c846:1280:a100:200e:772f:9ed5:6c88
+ts=1797159241.000
+visit_scheme=https
+uag=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+colo=VIE
+sliver=none
+http=http/2
+loc=SK
+tls=TLSv1.3
+sni=plaintext
+warp=off
+gateway=off
+rbi=off
+kex=X25519
